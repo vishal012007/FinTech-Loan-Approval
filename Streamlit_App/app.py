@@ -80,14 +80,14 @@ with st.sidebar:
             margin-bottom: 10px;
         ">
             <span style="color: #00FF7F; font-size: 22px; font-weight: 900; letter-spacing: 1px;">
-                Raunak Mishra
+                 Vishal Kashyp
             </span>
-            <br>
-            <span style="color: #A0AEC0; font-size: 18px; font-weight: bold;">&</span>
-            <br>
-            <span style="color: #00FF7F; font-size: 22px; font-weight: 900; letter-spacing: 1px;">
-                Vinayak Pandey
-            </span>
+            # <br>
+            # <span style="color: #A0AEC0; font-size: 18px; font-weight: bold;">&</span>
+            # <br>
+            # <span style="color: #00FF7F; font-size: 22px; font-weight: 900; letter-spacing: 1px;">
+            #     Vinayak Pandey
+            # </span>
         </div>
     """, unsafe_allow_html=True)
     
